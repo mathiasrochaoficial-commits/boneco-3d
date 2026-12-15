@@ -1,0 +1,14 @@
+{
+ "nome": "video",
+ "formato": "short",
+ "fps": 30,
+ "ppm": 165,
+ "final": 0.8,
+ "pausa": 0.12,
+ "acelera": 1,
+ "corta_pausas": 0.22,
+ "voz": { "onde": "Google AI Studio", "nome": "Riko", "estilo": "Narrador jovem e empolgado contando uma história absurda para um amigo. Ritmo rápido, sem pausas longas, com suspense e surpresa nas viradas. Sem respiração audível." },
+ "musica": "",
+ "musica_lufs": -27,
+ "legenda": { "ligada": true, "palavras": 2, "letras": 11, "tamanho": 74, "altura": 0.7, "cor": "#ffffff", "maiuscula": false }
+}
